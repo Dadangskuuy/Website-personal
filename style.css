@@ -1,0 +1,511 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:Arial, Helvetica, sans-serif;
+    line-height: 1.0;
+    background-color: #F9F9F9;
+    
+}
+
+nav div img {
+    height: 75px;
+}
+
+.logo-smkn-6 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-smkn-6 img {
+    width: 55px;
+    height: auto;
+}
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+    background: transparent;
+    z-index: 1000;
+    flex-wrap: wrap;
+    
+}
+
+.container {
+    justify-content: center;
+    gap: 30px;
+}
+
+@media screen and (max-width: 768px) {
+    nav {
+      flex-direction: column;
+      padding: 15px;
+      text-align: center;
+    }
+
+    .about {
+        flex-direction: column;
+        padding: 2rem 1rem;
+    }
+
+    .about-img img {
+        width: 200px;
+        height: 200px;
+        margin-top: 20px;
+    }
+}
+
+.about {
+    display: flex;
+    grid-template-columns: repeat(2, 1fr);
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+    padding: 1rem 8rem 1rem 8rem;
+    height: auto;
+    flex-wrap: wrap;
+}
+
+@media screen and (max-width: 768px) {
+    .about {
+        flex-direction: column; /* Foto di atas, teks di bawah */
+        padding: 2rem 1.5rem;
+        gap: 2rem;
+        text-align: center;
+    }
+
+    .about-text {
+        text-align: center;
+    }
+
+    .about-text h2 {
+        font-size: 28px;
+    }
+
+    .about-text h4 {
+        font-size: 18px;
+    }
+
+    .about-text p {
+        font-size: 16px;
+    }
+
+    .about-img img {
+        width: 200px;
+        height: auto;
+        margin-top: 0;
+    }
+}
+
+.btn-box {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #0779e4; /* Warna biru yang cocok untuk tema */
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+  
+.btn-box:hover {
+    background-color: #055db3; /* Warna hover sedikit lebih gelap */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+  
+
+.about-img img {
+    height: auto;
+    width: 250px;
+    border: 2px solid #ffffff;
+    border-radius: 10px;   /* Atau 0 jika ingin benar-benar kotak */
+    margin-top: 60px;
+    object-fit: cover;  
+    flex: 1;
+    text-align: center;  /* Biar gambar tetap rapi meskipun ukurannya diatur */
+}
+
+@media screen and (max-width: 768px) {
+    .about-img img {
+      width: 200px;
+      height: 200px;
+    }
+  }
+  
+.img {
+    display: block;
+    margin: 0 auto;
+}
+
+.about-text {
+    flex: 1;
+    text-align: left;
+}
+
+.about-text h2 {
+    font-size: 40px;
+    margin-bottom: 1rem;
+}
+
+.about .text h2 span {
+    color: #333;
+}
+
+.about-text h4 {
+    margin-bottom: 1rem;
+    font-size: 20px;
+}
+
+.about-text p {
+    margin-bottom: 1rem;
+    font-size: 18px;
+  }
+  
+
+.caption {
+    margin-top: 15px;
+    font-size: 1em;
+    font-style: italic;
+    color: #666;
+}
+
+header {
+    color: #f4f4f4;
+    padding: 15px 30px;
+    min-height: 70px;
+    background: transparent;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    position: fixed;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header a {
+    color: #212529;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+header ul {
+    list-style: none;
+    font-weight: bolder;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+header li {
+    display: inline-block;
+}
+
+header a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    header .container {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .nav-menu ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 15px;
+      }
+    
+      .nav-menu ul li {
+        display: block;
+      }
+}
+
+/* Bagian Hero */
+.hero {
+    text-align: center;
+    padding: 250px 0;
+    background: #0779e4;
+    color: #fff;
+    background-image: url('img/python-programming-web-development-coding-600nw-2490133475.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: white;
+}
+
+.hero h2 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.cta-button {
+    background: #333;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    height: 100px;
+}
+
+/* Bagian Tentang dan Layanan */
+section {
+    padding: 150px;
+    border-bottom: #ccc 1px solid;
+}
+
+section h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+.teman-list {
+    padding: 60px 20px;
+    border-bottom: #ccc 1px solid;
+    text-align: center;
+    height: 100vh;
+  }
+  
+  .teman-list h3 {
+    font-size: 2em;
+    margin-bottom: 30px;
+    color: #333;
+  }
+  
+  .teman-container {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+
+    gap: 30px;
+    flex-wrap: wrap; /* Agar responsif */
+  }
+
+  @media screen and (max-width: 768px) {
+    .teman-item img {
+      height: 150px; /* atau sesuaikan, misalnya 120px untuk lebih kecil */
+    }
+  
+    .teman-item {
+      margin-bottom: 20px; /* memberi space antara item dan bagian contact */
+    }
+  }
+  
+  .teman-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    max-width: 250px; /* 🔁 Ubah ukuran kotak jadi lebih besar */
+    text-align: center;
+    width: 90%;
+    transition: transform 0.2s;
+  }
+  
+  .teman-item img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    border-radius: 10px;
+    object-fit: cover;
+  }
+  
+  .teman-item p {
+    margin-top: 10px;
+    font-weight: bold;
+    color: #444;
+  }
+
+  .teman-item:hover {
+    transform: scale(1.03); /* Efek hover sedikit membesar */
+  }
+  
+
+@media(max-width: 768px) {
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    header nav ul {
+        padding-top: 10px;
+    }
+
+    header li {
+        display: block;
+        padding: 10px 0;
+    }
+
+    .layanan-list {
+        flex-direction: column;
+    }
+}
+
+.nav-footer {
+    background-color: #0B0C1A;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 25px 15px;
+    font-family: 'Arial', sans-serif;
+}
+  
+.nav ul li {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+}
+  
+.nav-footer li a {
+    color: #f4f4f4;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+  
+.nav-footer li a:hover {
+    text-decoration: underline;
+}
+
+.map {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    height: 0;
+    overflow: hidden;
+}
+
+.map iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.sosialmediaicon {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 10px;
+
+}
+
+@media (max-width: 768px) {
+    .sosialmediaicon {
+        gap: 15px;
+    }
+
+    .sosialmediaicon a {
+        font-size: 1.5rem;
+    }
+}
+
+.sosialmediaicon a {
+    font-size: 1.5rem;
+    text-decoration: none;
+    transition: color 0.3;
+    color: #333;
+    width: 30px;
+    height: auto;
+    gap: 15px;
+}
+
+.minimal-footer {
+    background-color: #0B0C1A; /* Sangat gelap */
+    color: #ccc;
+    padding: 20px 40px;
+    font-family: 'Arial', sans-serif;
+    font-size: 0.85rem;
+  }
+  
+  .footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .footer-menu {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .footer-menu li a {
+    color: #ccc;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  .footer-menu li a:hover {
+    color: white;
+  }
+
+.footer-icons a {
+    color: #ccc;
+    margin-left: 15px;
+    font-size: 1rem;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.footer-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.youtube a:hover {
+    color: red;
+}
+
+.instagram a:hover {
+    color: #E1306C;
+}
+
+.twitter a:hover {
+    color: #000000;
+}
+
+.facebook a:hover {
+    color: #1877F2;
+}
+
